@@ -65,6 +65,13 @@ INFERNODE=/path/to/infernode python3 test.py
 These checks run on Linux; the definitions have not been run in
 Notepad++ itself by the tests.
 
+## Releasing
+
+Actions > Release > Run workflow, with the version (`0.1.1`): every test
+runs on main and, if they pass, the commit is tagged `v<version>`. Notepad++'s collection points at the file on main, so a change there reaches it without another pull request.
+Every night the tests also run against InferNode's master, and an issue
+labelled `canary` stays open while they fail there.
+
 ## Notices
 
 Inferno® Operating System, originally by Bell Labs (Lucent), then Vita
