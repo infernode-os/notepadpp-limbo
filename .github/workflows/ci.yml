@@ -1,0 +1,37 @@
+name: CI
+
+# The definitions are what gen.py makes, well formed and complete, and
+# say what Limbo has: its keywords against the native compiler's lexer and
+# the Function List against every function of the InferNode tree pinned
+# below.
+
+on:
+  push:
+    branches: ['main']
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      INFERNODE_REF: d66ec50207ea3c291b8be5229c926773fe2663e4
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        path: notepadpp-limbo
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        repository: infernode-os/infernode
+        ref: ${{ env.INFERNODE_REF }}
+        path: infernode
+        sparse-checkout: |
+          limbo
+          appl
+    - name: Test
+      run: INFERNODE=$PWD/infernode python3 notepadpp-limbo/test.py

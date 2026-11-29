@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Notepad++'s Function List for the Limbo language (udl/Limbo.xml): each
+     function and method defined in a .b, as the Inferno trees write them,
+     name(args) or Adt.name(args): type at the margin, { on the next line. -->
+<NotepadPlus>
+	<functionList>
+		<parser displayName="Limbo" id="limbo_function" commentExpr="(?m-s:#.*$)">
+			<function mainExpr="(?m)^[A-Za-z_]\w*(?:\.[A-Za-z_]\w*)?(?=\s*\()[^;{}]*?\)[^;{}\n]*\n\{">
+				<functionName>
+					<nameExpr expr="^[A-Za-z_]\w*(?:\.[A-Za-z_]\w*)?" />
+				</functionName>
+			</function>
+		</parser>
+	</functionList>
+</NotepadPlus>
