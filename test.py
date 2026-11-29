@@ -32,7 +32,7 @@ for f, langs in gen.FILES.items():
 		nums = re.findall(r'(?:^| )(\d\d)', delim.firstChild.data if delim.firstChild else '')
 		ok(nums == ['%02d' % i for i in range(24)], '%s: 24 delimiter fields' % ul.getAttribute('name'))
 
-d = xml.dom.minidom.parse(os.path.join(here, 'udl', 'Limbo.xml'))
+d = xml.dom.minidom.parse(os.path.join(here, 'udl', 'Limbo_byInferNode.xml'))
 words = set()
 for k in d.getElementsByTagName('Keywords'):
 	if k.getAttribute('name').startswith('Keywords') and k.firstChild:

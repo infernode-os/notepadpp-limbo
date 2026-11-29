@@ -118,7 +118,7 @@ MK = udl('mk', '',
 	styles={'KEYWORDS1': 'AF00DB', 'KEYWORDS2': '001080', 'DELIMITERS1': 'A31515', 'DELIMITERS2': '001080'},
 	prefix=(2,))
 
-FILES = {'Limbo.xml': [LIMBO], 'Inferno-sh.xml': [INFERNOSH], 'mk.xml': [MK]}
+FILES = {'Limbo_byInferNode.xml': [LIMBO], 'Inferno-sh.xml': [INFERNOSH], 'mk.xml': [MK]}
 
 if __name__ == '__main__':
 	import os, xml.dom.minidom

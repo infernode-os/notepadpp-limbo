@@ -6,7 +6,7 @@ user defined languages (UDL 2.1) and a Function List parser. The same
 languages as [vscode-limbo](https://github.com/infernode-os/vscode-limbo)
 and [vim-limbo](https://github.com/infernode-os/vim-limbo).
 
-- `udl/Limbo.xml`: Limbo, for `.b` files. Its keywords are the native
+- `udl/Limbo_byInferNode.xml`: Limbo, for `.b` files. Its keywords are the native
   compiler's (`limbo/lex.c`), with `nil` and `iota`; `#` comments;
   `"strings"` and `'c'` with `\` escapes, `` `raw strings` ``; radix
   numbers (`16r1F`); folding on braces.
@@ -18,6 +18,10 @@ and [vim-limbo](https://github.com/infernode-os/vim-limbo).
   Function List panel (View > Function List).
 
 ## Install
+
+From Notepad++'s own collection of user defined languages, once it is
+listed there: [notepad-plus-plus/userDefinedLanguages](https://github.com/notepad-plus-plus/userDefinedLanguages).
+Or by hand, as follows.
 
 Language > User Defined Language > Define your language... > Import,
 and choose each file in `udl/`. Or copy them into
